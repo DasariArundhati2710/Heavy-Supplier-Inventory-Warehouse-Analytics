@@ -1,0 +1,2 @@
+dataset,column,missing_count,missing_percent
+purchase_orders_header.csv,received_date,2370,9.88
